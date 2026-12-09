@@ -88,7 +88,25 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Hawksoft Agentic Access](https://apis.io/agentic-access/hawksoft/hawksoft-agentic-access/)
+- [HawkSoft Agentic Access](https://apis.io/agentic-access/hawksoft/hawksoft-agentic-access/)
+
+#### JSON Schema (7)
+
+The data models the API reads and writes.
+
+- [Agency](https://apis.io/schemas/hawksoft/hawksoft-agency/)
+- [Attachment](https://apis.io/schemas/hawksoft/hawksoft-attachment/)
+- [Client](https://apis.io/schemas/hawksoft/hawksoft-client/)
+- [ClientReference](https://apis.io/schemas/hawksoft/hawksoft-client-reference/)
+- [LogNote](https://apis.io/schemas/hawksoft/hawksoft-log-note/)
+- [Office](https://apis.io/schemas/hawksoft/hawksoft-office/)
+- [Receipt](https://apis.io/schemas/hawksoft/hawksoft-receipt/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Hawksoft Context](https://apis.io/jsonld/hawksoft/hawksoft-context/)
 
 #### Collections (5)
 
@@ -100,30 +118,36 @@ Postman and Open Collection request collections.
 - [HawkSoft Partner Agencies Log Entries API](https://apis.io/collections/hawksoft/open-hawksoft-log-entries-api/)
 - [HawkSoft Partner Agencies Receipts API](https://apis.io/collections/hawksoft/open-hawksoft-receipts-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [HawkSoft API Rules](https://apis.io/rules/hawksoft/hawksoft-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Hawksoft Authentication](https://apis.io/security/hawksoft/hawksoft-authentication/)
-- [Hawksoft Domain Security](https://apis.io/security/hawksoft/hawksoft-domain-security/)
+- [HawkSoft Authentication](https://apis.io/security/hawksoft/hawksoft-authentication/)
+- [HawkSoft Domain Security](https://apis.io/security/hawksoft/hawksoft-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Hawksoft Plans Pricing](https://apis.io/plans/hawksoft/hawksoft-plans-pricing/)
+- [HawkSoft Plans Pricing](https://apis.io/plans/hawksoft/hawksoft-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Hawksoft Rate Limits](https://apis.io/rate-limits/hawksoft/hawksoft-rate-limits/)
+- [HawkSoft Rate Limits](https://apis.io/rate-limits/hawksoft/hawksoft-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Hawksoft Finops](https://apis.io/finops/hawksoft/hawksoft-finops/)
+- [HawkSoft Finops](https://apis.io/finops/hawksoft/hawksoft-finops/)
 
 ## Where to find this API
 
@@ -132,23 +156,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://www.hawksoft.com)
 - [Documentation](https://partner.hawksoft.app/)
 - [Sign up](https://www.hawksoft.com/about/partners/)
+- [Support](https://www.hawksoft.com/support)
 - [Blog](https://blog.hawksoft.com/)
+- [Security](https://www.hawksoft.com/security/)
 - [Terms of service](https://www.hawksoft.com/terms/api/)
+- [Privacy policy](https://www.hawksoft.com/privacy/)
+- [Status](https://www.hawksoft.com/status/)
 
 ## API Evangelist rating
 
-**Kin Score 30.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 32.7** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 47.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract quality | 51.5 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 28.9 |
+| Access clarity | 31.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 23.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +186,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -171,8 +199,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.0** — Insurance
+**Regulatory alignment 8.8** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/hawksoft/](https://apis.io/providers/hawksoft/).
 
